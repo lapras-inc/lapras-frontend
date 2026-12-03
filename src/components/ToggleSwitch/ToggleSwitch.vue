@@ -15,7 +15,7 @@
 </template>
 
 <script lang="ts">
-import { defineComponent } from 'vue'
+import { defineComponent, nextTick } from 'vue'
 
 export default defineComponent({
   inheritAttrs: false,
@@ -33,10 +33,12 @@ export default defineComponent({
     'update:modelValue': null,
   },
   setup(props, context) {
-    const emitInput = (value: boolean) =>
-      context.emit('update:modelValue', value)
-    const onInput = (e: Event) =>
-      emitInput((e.target as HTMLInputElement).checked)
+    const onInput = async (e: Event) => {
+      const input = e.target as HTMLInputElement
+      context.emit('update:modelValue', input.checked)
+      await nextTick()
+      input.checked = props.modelValue
+    }
 
     return {
       onInput,
