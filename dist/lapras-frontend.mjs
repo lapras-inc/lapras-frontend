@@ -1998,6 +1998,7 @@ const Fo = /* @__PURE__ */ D(wo, [["render", Oo], ["__scopeId", "data-v-e8caa5d7
     })));
     return (n, o) => (p(), m("div", {
       class: "content-loader",
+      "aria-busy": "true",
       style: U({
         gap: `${n.gap}em`
       })
@@ -2028,7 +2029,7 @@ const Fo = /* @__PURE__ */ D(wo, [["render", Oo], ["__scopeId", "data-v-e8caa5d7
       ], 4))), 128))
     ], 4));
   }
-}), No = /* @__PURE__ */ D(Bo, [["__scopeId", "data-v-3620d5a4"]]);
+}), No = /* @__PURE__ */ D(Bo, [["__scopeId", "data-v-bbf6bd2f"]]);
 export {
   Co as AvatarImg,
   Io as Card,

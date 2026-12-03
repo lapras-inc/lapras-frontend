@@ -1,6 +1,7 @@
 <template>
   <div
     class="content-loader"
+    aria-busy="true"
     :style="{
       gap: `${gap}em`,
     }"
